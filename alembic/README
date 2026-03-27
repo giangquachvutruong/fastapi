@@ -1,0 +1,10 @@
+Trust port from window to WSL:
+Control Panel\System and Security\Windows Defender Firewall => Advanced settings => Inbound rules => New rule => Port => Add 5432
+
+
+Generic single-database configuration.
+Run migration:
+1- Generate the initial revision
+    alembic revision --autogenerate -m "initial"
+2- Apply it to the database
+    alembic upgrade head
